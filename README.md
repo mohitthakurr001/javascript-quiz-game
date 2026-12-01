@@ -1,28 +1,43 @@
 # JavaScript Quiz Game
 
-This is a simple quiz game created using JavaScript.
+This is a simple JavaScript quiz game created as part of my Web Development assignment.
 
 ## Features
+
 - Contains 5 quiz questions.
-- Uses an array to store questions and answers.
-- Uses a function and for loop.
-- Takes answers using prompt().
-- Shows correct or wrong feedback using alert().
-- Checks answers using toLowerCase() and trim().
-- Displays the final score.
+- Uses an array of objects to store questions and answers.
+- Uses a `runQuiz()` function.
+- Uses a `for` loop to display questions one by one.
+- Takes user input using `prompt()`.
+- Checks answers using `toLowerCase()` and `trim()`.
+- Provides immediate feedback using `alert()`.
+- Tracks the score and displays the final result.
 
 ## How to Run
+
 1. Open Google Chrome.
 2. Press F12 to open Developer Tools.
-3. Go to the Sources tab.
-4. Open Snippets and create a new snippet.
-5. Copy the code from quiz.js into the snippet.
-6. Run the snippet.
-7. Answer the quiz questions and check your final score.
+3. Go to the Console tab.
+4. Open the `quiz.js` file in VS Code.
+5. Copy the entire JavaScript code.
+6. Paste the code into the browser Console and press Enter.
+7. Answer the quiz questions using the pop-up prompts.
+8. Check your final score.
 
 ## Technologies Used
-- HTML
+
 - JavaScript
 
+## Concepts Used
+
+- Arrays
+- Objects
+- Functions
+- For Loops
+- If-Else Statements
+- User Input and Output
+- String Methods
+
 ## Author
+
 Mohit
