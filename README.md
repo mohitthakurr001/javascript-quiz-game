@@ -12,9 +12,13 @@ This is a simple quiz game created using JavaScript.
 - Displays the final score.
 
 ## How to Run
-1. Open index.html using Live Server.
-2. Answer the questions in the pop-up prompts.
-3. Check your final score.
+1. Open Google Chrome.
+2. Press F12 to open Developer Tools.
+3. Go to the Sources tab.
+4. Open Snippets and create a new snippet.
+5. Copy the code from quiz.js into the snippet.
+6. Run the snippet.
+7. Answer the quiz questions and check your final score.
 
 ## Technologies Used
 - HTML
